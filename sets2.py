@@ -1,0 +1,13 @@
+s={1,2,4,5}
+s1={8,9,7,5}
+print(s.union(s1))
+s.update(s1)
+print(s,s1)
+inter=s.intersection(s1)
+print(inter)
+diff=s.difference(s1)
+print(diff)
+print(s.isdisjoint(s1))
+print(s.issuperset(s1))
+s.remove(1)
+print(s)
